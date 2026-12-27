@@ -1,0 +1,159 @@
+.profile-page {
+  min-height: 100vh;
+  padding: 30px 15px;
+  background: #fff7ed;
+}
+
+.profile-card {
+  max-width: 700px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px #0000000d;
+}
+
+.back-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  border: none;
+  color: #ea580c;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.profile-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.profile-icon {
+  background: #ffedd5;
+  color: #ea580c;
+  width: 60px;
+  height: 60px;
+  border-radius: 15px;
+  display: grid;
+  place-items: center;
+}
+
+.profile-heading h2 {
+  margin: 0 0 5px;
+}
+
+.profile-heading p {
+  color: #777;
+  margin: 0;
+  font-size: 14px;
+}
+
+.diet-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.diet-option {
+  padding: 16px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.diet-option.selected {
+  background: #fff7ed;
+  border-color: #ea580c;
+  color: #c2410c;
+  font-weight: 600;
+}
+
+.allergy-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.allergy-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  text-transform: capitalize;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.allergy-option input {
+  width: auto;
+  margin: 0;
+  accent-color: #ea580c;
+}
+
+.profile-card select,
+.profile-card textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  font: inherit;
+  outline: none;
+}
+
+.profile-card select:focus,
+.profile-card textarea:focus {
+  border-color: #ea580c;
+}
+
+.safety-note {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #f0fdf4;
+  color: #15803d;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.safety-note svg {
+  flex-shrink: 0;
+}
+
+.profile-success {
+  padding: 12px;
+  background: #dcfce7;
+  color: #15803d;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.save-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+@media (max-width: 600px) {
+  .allergy-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .profile-card {
+    padding: 20px;
+  }
+}
