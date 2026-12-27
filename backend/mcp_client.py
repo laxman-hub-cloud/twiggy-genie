@@ -1,13 +1,17 @@
+
 import os
 import json
 import httpx
+
 from dotenv import load_dotenv
 
 load_dotenv()
 
+PORT = os.getenv("PORT", "8000")
+
 MCP_URL = os.getenv(
     "MCP_URL",
-    "http://127.0.0.1:8000/mcp"
+    f"http://127.0.0.1:{PORT}/mcp"
 )
 
 
@@ -45,6 +49,15 @@ class GenieMCPClient:
         )
 
         response.raise_for_status()
+
+        session_id = response.headers.get(
+            "Mcp-Session-Id"
+        )
+
+        if session_id:
+            self.client.headers[
+                "Mcp-Session-Id"
+            ] = session_id
 
         data = response.json()
 
